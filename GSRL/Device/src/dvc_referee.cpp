@@ -231,9 +231,6 @@ void Referee::solveFrameData(const uint8_t *frame)
         case CmdID::MAP_ROBOT_DATA:
             memcpy(&m_mapRobotData, frame + index, sizeof(MapRobotData));
             break;
-        case CmdID::REMOTE_CONTROL:
-            memcpy(&m_customClientData, frame + index, sizeof(CustomClientData));
-            break;
         case CmdID::CUSTOM_INFO:
             memcpy(&m_customInfo, frame + index, sizeof(CustomInfoData));
             break;
